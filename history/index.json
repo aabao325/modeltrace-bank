@@ -1,0 +1,120 @@
+{
+  "schema": "modeltrace-bank-history.1",
+  "updated_at": "2026-12-03T06:27:26Z",
+  "versions": [
+    {
+      "id": "20261203T062726Z",
+      "built_at": "2026-12-03T06:27:26.144204+00:00",
+      "file": "20261203T062726Z.json",
+      "models": 28,
+      "responses": 1757,
+      "families": [
+        "claude",
+        "deepseek",
+        "glm",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8419,
+        "2": 0.8571,
+        "3": 0.9016
+      },
+      "bytes": 3483981,
+      "source_commit": "d320b536c4303264b9e00800da1218dfbbca7990"
+    },
+    {
+      "id": "20261203T034724Z",
+      "built_at": "2026-12-03T03:55:13.536903+00:00",
+      "file": "20261203T034724Z.json",
+      "models": 26,
+      "responses": 1685,
+      "families": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8376,
+        "2": 0.8528,
+        "3": 0.8966
+      },
+      "bytes": 3241697,
+      "source_commit": "c7a4cb6e2d5f8600ecda598b243602b95bee2ea1"
+    },
+    {
+      "id": "20261130T151152Z",
+      "built_at": "2026-11-30T15:11:52.304570+00:00",
+      "file": "20261130T151152Z.json",
+      "models": 22,
+      "responses": 1541,
+      "families": [
+        "claude",
+        "gpt"
+      ],
+      "cv": {
+        "1": 0.8209,
+        "2": 0.845,
+        "3": 0.8873
+      },
+      "bytes": 2907717,
+      "source_commit": "8f5bd38f4aff007bd3d1ec69a302a0bd2f4a6eb7"
+    },
+    {
+      "id": "20261130T145908Z",
+      "built_at": "2026-11-30T14:59:08.625885+00:00",
+      "file": "20261130T145908Z.json",
+      "models": 22,
+      "responses": 1541,
+      "families": [
+        "claude",
+        "gpt"
+      ],
+      "cv": {
+        "1": 0.8209,
+        "2": 0.845,
+        "3": 0.8873
+      },
+      "bytes": 2907719,
+      "source_commit": "ad8c29d4ccaf98df69ad219faf7b5d29ffb9697d"
+    },
+    {
+      "id": "20261129T101401Z",
+      "built_at": "2026-11-29T10:14:01.091026+00:00",
+      "file": "20261129T101401Z.json",
+      "models": 22,
+      "responses": 1541,
+      "families": [
+        "claude",
+        "gpt"
+      ],
+      "cv": {
+        "1": 0.8209,
+        "2": 0.845,
+        "3": 0.8873
+      },
+      "bytes": 2907717,
+      "source_commit": "d6e2f101ebea8c604fcb2cf999ff304982008bda"
+    },
+    {
+      "id": "20261127T120306Z",
+      "built_at": "2026-11-27T12:03:06.901662+00:00",
+      "file": "20261127T120306Z.json",
+      "models": 22,
+      "responses": 1541,
+      "families": [
+        "claude",
+        "gpt"
+      ],
+      "cv": {
+        "1": 0.8209,
+        "2": 0.845,
+        "3": 0.8873
+      },
+      "bytes": 2907718,
+      "source_commit": "f33b7c5"
+    }
+  ],
+  "keep": 6
+}
