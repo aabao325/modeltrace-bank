@@ -1,0 +1,131 @@
+{
+  "schema": "modeltrace-bank-history.1",
+  "updated_at": "2026-12-25T10:08:13Z",
+  "versions": [
+    {
+      "id": "20261225T100813Z",
+      "built_at": "2026-12-25T10:08:13.291472+00:00",
+      "file": "20261225T100813Z.json",
+      "models": 35,
+      "responses": 2009,
+      "families": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "glm",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8402,
+        "2": 0.869,
+        "3": 0.9107
+      },
+      "bytes": 4775322,
+      "source_commit": "5a9413204c5de33a866d6f870bfabd00eec78f2f"
+    },
+    {
+      "id": "20261225T100304Z",
+      "built_at": "2026-12-25T10:03:04.156064+00:00",
+      "file": "20261225T100304Z.json",
+      "models": 35,
+      "responses": 2009,
+      "families": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "glm",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8402,
+        "2": 0.869,
+        "3": 0.9107
+      },
+      "bytes": 4775319,
+      "source_commit": "de631042960b20fe667a468d7fe26e68c7935986"
+    },
+    {
+      "id": "20261214T122449Z",
+      "built_at": "2026-12-14T12:24:49.352987+00:00",
+      "file": "20261214T122449Z.json",
+      "models": 29,
+      "responses": 1793,
+      "families": [
+        "claude",
+        "deepseek",
+        "glm",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8405,
+        "2": 0.8583,
+        "3": 0.9039
+      },
+      "bytes": 3584327,
+      "source_commit": "dcbeaa07d361dc27458587e67bb2dd7ef154ad1c"
+    },
+    {
+      "id": "20261203T062726Z",
+      "built_at": "2026-12-03T06:27:26.144204+00:00",
+      "file": "20261203T062726Z.json",
+      "models": 28,
+      "responses": 1757,
+      "families": [
+        "claude",
+        "deepseek",
+        "glm",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8419,
+        "2": 0.8571,
+        "3": 0.9016
+      },
+      "bytes": 3483981,
+      "source_commit": "d320b536c4303264b9e00800da1218dfbbca7990"
+    },
+    {
+      "id": "20261203T034724Z",
+      "built_at": "2026-12-03T03:55:13.536903+00:00",
+      "file": "20261203T034724Z.json",
+      "models": 26,
+      "responses": 1685,
+      "families": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "kimi"
+      ],
+      "cv": {
+        "1": 0.8376,
+        "2": 0.8528,
+        "3": 0.8966
+      },
+      "bytes": 3241697,
+      "source_commit": "c7a4cb6e2d5f8600ecda598b243602b95bee2ea1"
+    },
+    {
+      "id": "20261130T151152Z",
+      "built_at": "2026-11-30T15:11:52.304570+00:00",
+      "file": "20261130T151152Z.json",
+      "models": 22,
+      "responses": 1541,
+      "families": [
+        "claude",
+        "gpt"
+      ],
+      "cv": {
+        "1": 0.8209,
+        "2": 0.845,
+        "3": 0.8873
+      },
+      "bytes": 2907717,
+      "source_commit": "8f5bd38f4aff007bd3d1ec69a302a0bd2f4a6eb7"
+    }
+  ],
+  "keep": 6
+}
